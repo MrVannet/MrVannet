@@ -1,15 +1,15 @@
-# 📰 Hi, I’m IM VANNET
+# 👋 Hi, I’m IM VANNET
 
 <a href="https://topcontributor.dev/users/MrVannet">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://topcontributor.dev/users/MrVannet/cards/magazine.svg?theme=dark">
-    <img alt="@MrVannet on TopContributor: ranks, contributions, streak and achievements on a page of a magazine" src="https://topcontributor.dev/users/MrVannet/cards/magazine.svg?theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://topcontributor.dev/users/MrVannet/cards/neubrutalism.svg?theme=dark">
+    <img alt="@MrVannet on TopContributor: ranks, contributions, streak and achievements in loud blocks with hard shadows" src="https://topcontributor.dev/users/MrVannet/cards/neubrutalism.svg?theme=light">
   </picture>
 </a>
 
-## _About me_
+## 🟨 ABOUT ME
 
-> Senior Flutter Mobile Developer | BLoC & MVVM, multi-flavor builds, real-time integrations & App Store / Google Play deployments.
+Senior Flutter Mobile Developer | BLoC & MVVM, multi-flavor builds, real-time integrations & App Store / Google Play deployments.
 
 - Works at @turbotechlabs
 - Based in Cambodia
@@ -18,14 +18,14 @@
 
 ---
 
-## _Achievements_
+## 🟥 ACHIEVEMENTS
 
 - ⭐ **Early member**: Here from the start
 - ⭐ **Claimed profile**: Claimed with GitHub
 
 ---
 
-## _Top repositories_
+## 🟦 TOP REPOSITORIES
 
 - [**smart_tabbar**](https://github.com/MrVannet/smart_tabbar): A smart tab bar package for Flutter · ★ 0 · Dart
 - [**smart_bottom_nav**](https://github.com/MrVannet/smart_bottom_nav): A smart bottom navigation bar package for Flutter · ★ 0 · Dart
@@ -34,6 +34,6 @@
 
 ---
 
-## _Contact_
+## 🟩 CONTACT
 
 [GitHub](https://github.com/MrVannet) · [t.me/imvannet](https://t.me/imvannet)
